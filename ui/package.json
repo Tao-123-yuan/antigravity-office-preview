@@ -1,0 +1,25 @@
+{
+  "name": "office-preview-ui",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-file MCP App UI for the Antigravity office-preview plugin",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.2.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}

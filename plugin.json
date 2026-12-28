@@ -1,0 +1,15 @@
+{
+  "name": "office-preview",
+  "displayName": "Office 高保真预览",
+  "version": "1.2.0",
+  "description": "在 Antigravity 右侧辅助面板中高保真预览 PowerPoint (.pptx/.ppt/.pptm/.ppsx/.pps/.odp) 与 Word (.docx/.doc/.docm/.rtf/.odt) 文档，优先调用本机 Microsoft Office / WPS / LibreOffice 原生打印级高分辨率渲染，支持仿原生 PDF 居中调节条、透明划词复制、钢笔框选批注与文档自动热更新。",
+  "author": "Tao-123-yuan",
+  "homepage": "https://github.com/Tao-123-yuan/antigravity-office-preview",
+  "repository": "https://github.com/Tao-123-yuan/antigravity-office-preview",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Office 预览侧边栏，让我选择本地 PPT 或 Word 文档",
+    "在侧边栏高保真预览当前目录里的 PowerPoint 演示文稿",
+    "预览这份 Word 文档并帮我总结第 1 页的核心内容"
+  ]
+}

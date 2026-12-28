@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "viewer": {
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/server/server.py",
+        "--data-dir=${PLUGIN_DATA}"
+      ],
+      "timeoutSeconds": 240
+    }
+  }
+}
